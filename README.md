@@ -1,3 +1,5 @@
+
+
 # angular-twig-pack : The AngularJS Twig like
 
 ***
@@ -21,7 +23,7 @@ All js source file can be found in the [js](https://github.com/firehist/angular-
 
 ### Build
 
-You can use buils.sh bash script into the `build/` directory.
+You can use build.sh bash script into the `build/` directory.
 
 ```bash
 $ ./build/build.sh
